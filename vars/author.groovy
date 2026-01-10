@@ -1,3 +1,7 @@
+deff call() {
+    "Dian Ramadhani - Universitas Muhammadiyah Makassar"
+}
+
 def name() {
     "Dian Ramadhani"
 }
