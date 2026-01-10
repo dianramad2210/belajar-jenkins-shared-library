@@ -1,4 +1,4 @@
-deff call() {
+def call() {
     "Dian Ramadhani - Universitas Muhammadiyah Makassar"
 }
 
